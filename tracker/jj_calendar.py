@@ -141,23 +141,35 @@ def get_start_date(the_time_units):
 
   # getting start date from the units of time variable in netcdf
   start = "%s" % (the_time_units)
+  
+  print('start: ', start)
+  start = start[len('hours since '):]  # remove 'hours since ' part
+  year = start[:4]
+  month = start[5:7]
+  day = start[8:10]
+  time = '00:00:00'
+  tmp = 'hours' #?
+  
+  start = f"{year}-{month}-{day} {time}"
+  print(start)
+  return start, tmp
 
-  # splitting up the start date by spaces
-  tmp = start.split()
+  # # splitting up the start date by spaces
+  # tmp = start.split()
 
-  # stripping the start variable to create get the year, month, day and time
-  tmp1 = tmp[2].split("-")
-  tmp2 = tmp[3].split(":")
-  tmp3 = 0
+  # # stripping the start variable to create get the year, month, day and time
+  # tmp1 = tmp[2].split("-")
+  # tmp2 = tmp[3].split(":")
+  # tmp3 = 0
 
-  # String that specifies the start date
-  # will be used in the datetime function to get the start datetime variable
-  start = "%04d-%02d-%02d %02d:%02d:%02d" % \
-          (int(tmp1[0]),int(tmp1[1]),\
-           int(tmp1[2]),int(tmp2[0]),int(tmp2[1]),\
-           int(tmp3))
+  # # String that specifies the start date
+  # # will be used in the datetime function to get the start datetime variable
+  # start = "%04d-%02d-%02d %02d:%02d:%02d" % \
+  #         (int(tmp1[0]),int(tmp1[1]),\
+  #          int(tmp1[2]),int(tmp2[0]),int(tmp2[1]),\
+  #          int(tmp3))
 
-  return start, tmp[0]
+  # return start, tmp[0]
 
 
 # Jeyavinoth: 

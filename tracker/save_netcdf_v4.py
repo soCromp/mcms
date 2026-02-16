@@ -78,7 +78,8 @@ class Save_NetCDF:
         lon[:] = self.lons
 
         # Populate data
-        thedata[:] = self.z
+        print(thedata[:].shape, self.z.shape, self.z.reshape(thedata[:].shape))
+        thedata[:] = self.z.reshape(thedata[:].shape)
 
         # Write to file
         rootgrp.close()

@@ -22,6 +22,7 @@ import sys,os
 import math, numpy
 import defines
 import jj_calendar as jjCal
+from tqdm import tqdm
 
 def setup_center_finder(defs,gcd,g2l,ij2grid,grid2ij,defs_grid):
     """Setup stuff for center_finder"""
@@ -137,8 +138,7 @@ def setup_center_finder(defs,gcd,g2l,ij2grid,grid2ij,defs_grid):
     ldict = {} # define dictionary for laplacian calcuations
     ijdict = {} # define dictionary of i,j lon,lat for gridid
 
-    for cnt in range(maxid):
-
+    for cnt in tqdm(range(maxid)):
         i,j = grid2ij(cnt,im,jm)
         lon = g2l(i,start_lon,start_lat,dlon,dlat,jm=jm,lat_lon_flag="lon",
                   edge_flag=False,center_flag="center",flag_360=True,

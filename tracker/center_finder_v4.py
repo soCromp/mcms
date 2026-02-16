@@ -250,7 +250,7 @@ def main(centers_file, defs_set, dumped_centers_file, imports,
     if exit_on_error:
         do_this = 'print (smsg); print (msg); sys.exit("\t\tDate_Stamp:"+date_stamp)'
     else:
-        do_this = 'print (smsg); print (msg); print "\t\tDate_Stamp:"+date_stamp'
+        do_this = 'print (smsg); print (msg); print ("\t\tDate_Stamp:"+date_stamp)'
 
 ##CUT
     ## Temp array for histograms
@@ -1452,14 +1452,17 @@ if __name__=='__main__':
     for iyear in range(iyears):
         main_line = big_buffer[iyear][1]
         args = main_line.split(" ")
+        print(args)
         # Remove any empty strings....
         args = [x for x in args if x]
+        print(args)
         if verbose:
             print ("\n\tYear", big_buffer[iyear][0],)
             print ("\tmain_line:",main_line,)
             print ("\targs:",args)
 
         # if percentage == '(100.00%)' 8 args if '( 99.99%)' 9
+        print(args)
         if len(args) == 8:
             total_cnt += int(args[3])
             candidates += int(args[6])

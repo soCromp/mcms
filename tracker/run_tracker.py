@@ -74,12 +74,18 @@ os.chdir(defines.code_folder)
 print ("Curently in folder: ", os.getcwd())
 
 ####### running the code to track ###########
+print('\n\n---SETUP---\n\n')
 os.system('python3 setup_v4.py')
+print('\n\n---CENTER FINDER---\n\n')
 os.system('python3 center_finder_v4.py')
+print('\n\n---TRACK FINDER---\n\n')
 os.system('python3 track_finder_v4.py')
+print('\n\n---READ 1---\n\n')
 os.system('python3 read_mcms_v4.py template_temp_multi_1.py')
+print('\n\n---READ 2---\n\n')
 os.system('python3 read_mcms_v4.py template_temp_multi_2.py')
 if (defines.create_matlab_dictionaries):
+  print('\n\n---MATLAB CREATION---\n\n')
   os.system('python3 main_create_dict.py')
 
 

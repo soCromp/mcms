@@ -738,6 +738,7 @@ def main(defs_set,imports,years,out_path,centers_file,shared_path,slp_path,
                 err_num = 1
                 smsg = "\n\tFail Check %d: A timestep(s) skipped." % (err_num)
                 msg = "\t\tadate: %d adatelast: %d" % (adate,adatelast)
+                date_stamp=str(adate)
                 exec(do_this)
         adatelast = adate
         step += 1

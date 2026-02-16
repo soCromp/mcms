@@ -5,144 +5,20 @@ import os
 #########################################################################################
 
 # location of the source code that is required to run
-source_code_folder = '/localdrive/drive10/mcms_tracker/'
+source_code_folder = '/home/sonia/mcms/'
 
 # # location of the slp data to be copied into the data directory
 # SLP folder should cotain the data for slp in the format slp.2010.nc
 
-# slp_data_directory = '/home/jfbooth/FOR_JJ_DATA/ERAI2018/'
-# topo_file = '/home/jfbooth/FOR_JJ_DATA/ERAI2018/erai_hgt.nc'
-# model = 'finaltest'
-# over_write_years = [2018, 2018]
-
-# slp_data_directory = '/localdrive/drive10/mcms_tracker/RUNDIR/DATA/'
-# topo_file = '/localdrive/drive10/mcms_tracker/RUNDIR/erai_hgt.nc'
-# model = 'postleap'
-# over_write_years = [2000, 2001]
-
-# slp_data_directory = '/localdrive/drive6/erai/converts/'
-# # topo_file = '/home/jfbooth/FOR_JJ_DATA/ERAI2018/erai_hgt.nc'
-# topo_file = '/localdrive/drive6/erai/converts/invariants.nc'
-# var_data_directory = '/localdrive/drive6/erai/converts/'
-# model = 'mdtfera'
-# over_write_years = [2008, 2012]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/six_hrly/converts'
-# var_data_directory = '/localdrive/drive6/era5/data/six_hrly/converts/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# pumodel = 'era18'
-# over_write_years = [2018, 2018]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/six_hrly/converts'
-# var_data_directory = '/localdrive/drive6/era5/data/six_hrly/converts/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'newera19'
-# over_write_years = [2019, 2019]
-
-# slp_data_directory = '/localdrive/drive10/jj/mdtf/wkdir/MDTF_QBOi.EXP1.AMIP.001_1979_1979/etc_composites/tmp/data_converts'
-# var_data_directory = '/localdrive/drive10/jj/mdtf/wkdir/MDTF_QBOi.EXP1.AMIP.001_1979_1979/etc_composites/tmp/data_converts'
-# topo_file = '/localdrive/drive6/erai/converts/invariants.nc'
-# model = 'qboi79'
-# over_write_years = [1979, 1979]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/hrly/converts'
-# var_data_directory = '/localdrive/drive6/era5/data/hrly/converts/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'erahrly19'
-# over_write_years = [2019, 2019]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/hrly/converts'
-# var_data_directory = '/localdrive/drive6/era5/data/hrly/converts/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'tmperahrly18'
-# over_write_years = [2018, 2018]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/tmp_6hrly/'
-# var_data_directory = '/localdrive/drive6/era5/data/tmp_6hrly/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'tmpera18'
-# over_write_years = [2018, 2018]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/hrly/converts'
-# var_data_directory = '/localdrive/drive6/era5/data/hrly/converts/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'erahrly19'
-# over_write_years = [2019, 2019]
-
-# slp_data_directory = '/localdrive/drive6/gfdl/converts/'
-# # slp_data_directory = '/home/jfbooth/FOR_JJ_MDTF_SLP/2PM/OGRES/'
-# var_data_directory = '/localdrive/drive6/gfdl/converts/'
-# topo_file = '/localdrive/drive6/gfdl/convert_invariants.nc'
-# model = 'newgfdl'
-# over_write_years = [2008, 2012]
-
-# slp_data_directory = '/localdrive/drive6/leo/converts/'
-# var_data_directory = '/localdrive/drive6/leo/converts/'
-# topo_file = '/localdrive/drive6/leo/convert_invariants.nc'
-# model = 'testleo'
-# over_write_years = [2008, 2012]
-
-slp_data_directory = '/localdrive/drive6/tamu/converts/'
-var_data_directory = '/localdrive/drive6/tamu/converts/'
-topo_file = '/localdrive/drive6/tamu/converts/invariants.nc'
-model = 'testtamu'
-over_write_years = [1950, 2050]
-
-# slp_data_directory = '/localdrive/drive6/gfdl/converts/'
-# var_data_directory = '/localdrive/drive6/gfdl/converts/'
-# topo_file = '/localdrive/drive6/gfdl/convert_invariants.nc'
-# model = 'testgfdl'
-# over_write_years = [2008, 2012]
-
-# slp_data_directory = '/localdrive/drive6/leo/converts/'
-# var_data_directory = '/localdrive/drive6/leo/converts/'
-# topo_file = '/localdrive/drive6/leo/convert_invariants.nc'
-# model = 'testleo'
-# over_write_years = [2008, 2012]
-
-# slp_data_directory = '/localdrive/drive6/leo/converts/'
-# var_data_directory = '/localdrive/drive6/leo/converts/'
-# topo_file = '/localdrive/drive6/leo/convert_invariants.nc'
-# model = 'leo'
-# over_write_years = [2008, 2012]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/tmp_2hrly/'
-# var_data_directory = '/localdrive/drive6/era5/data/tmp_2hrly/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'era2hrly19'
-# over_write_years = [2019, 2019]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/tmp_3hrly/'
-# var_data_directory = '/localdrive/drive6/era5/data/tmp_3hrly/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'era3hrly19'
-# over_write_years = [2019, 2019]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/tmp_3hrly/'
-# var_data_directory = '/localdrive/drive6/era5/data/tmp_3hrly/'
-# topo_file = '/localdrive/drive6/era5/convert_invariants.nc'
-# model = 'era3hrly18'
-# over_write_years = [2018, 2018]
-
-# slp_data_directory = '/localdrive/drive10/mcms_tracker/RUNDIR/DATA365'
-# topo_file = '/localdrive/drive10/mcms_tracker/RUNDIR/TOPO365/rwcntrl_hgt.nc'
-# model = 'jj365'
-# over_write_years = [1902, 1905]
-
-# slp_data_directory = '/localdrive/drive6/era5/data/slp_rename_2deg/'
-# topo_file = '/localdrive/drive10/mcms_tracker/FIXME_slp_converts/era5/era5.hgt_2deg.nc'
-# model = 'testhr2deg'
-# over_write_years = [2000, 2000]
-
-# location of the place where to run the tracker code, it will create the folder
-# main_folder_abbrv is the sub directory that should be created to run the code
-# model = 'mdtfaero'
-# model = 'mdtfnaud'
+slp_data_directory = '/home/cyclone/'
+topo_file = '/home/cyclone/topo.nc'
+model = 'era5'
+over_write_years = [2011, 2024]
 
 # location to which to save the outputs from the tracker
 # also this is the location from which the tracker will be run 
 # NOTE: the tracker does not run from the source code location
-main_folder_location = '/localdrive/drive10/mcms_tracker/RUNDIR/'
+main_folder_location = '/home/sonia/mcms/tracker/aaa/' #track_1940_to_1942_grid0.5_6hr_may28 (see track_finder_v4.py line 702)
 
 # creating the links to other folder locations that are called by other python codes
 main_folder = os.path.join(main_folder_location, model) + '/'
