@@ -12,8 +12,8 @@ import os
 # fn = '/localdrive/drive10/mcms_tracker/FIXME_slp_converts/era5/topo_2deg.nc'
 # out_fn = '/localdrive/drive10/mcms_tracker/FIXME_slp_converts/era5/era5.hgt_2deg.nc'
 
-fn = '/localdrive/drive6/era5/invariants.nc'
-out_fn = '/localdrive/drive6/era5/convert_invariants.nc'
+fn = './invariants.nc'
+out_fn = './prepped_topo.nc'
 # out_fn = '/localdrive/drive10/mcms_tracker/FIXME_slp_converts/era5/era5.hgt.nc'
 
 # # Standard sample output that is used by the tracker
@@ -30,6 +30,7 @@ out_fn = '/localdrive/drive6/era5/convert_invariants.nc'
 # print('\n ================================== \n')
 
 ds = xr.open_dataset(fn)
+print(ds)
 # ds = ds.isel(time=0)
 ds = ds.rename({'z': 'hgt', 'latitude': 'lat', 'longitude': 'lon'})
 ds['hgt'] = ds['hgt']/9.8
